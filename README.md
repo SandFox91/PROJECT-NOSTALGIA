@@ -1,4 +1,4 @@
-NOSTALGIA
+PROJECT NOSTALGIA
 
 🎮 A premium retro-inspired EmulationStation theme designed for handheld gaming.
 
