@@ -1,3 +1,5 @@
+<img width="2472" height="1872" alt="IMG_3568" src="https://github.com/user-attachments/assets/a68891ae-15be-4ec1-a34d-65ad33289834" />
+
 PROJECT NOSTALGIA
 
 🎮 A premium retro-inspired EmulationStation theme designed for handheld gaming.
