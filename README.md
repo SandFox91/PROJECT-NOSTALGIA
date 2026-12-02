@@ -51,16 +51,21 @@ The multi-firmware package includes dedicated configuration files for different 
 
 Firmware-specific notes
 
-	•	Batocera / KNULLI / Pan4Elec: Use the default theme.xml. No changes required.
-	•	dArkOS / dArkOS4Clone: The default configuration supports color schemes and UI scaling. theme.xml.darkos is available as a fallback if something doesn’t display correctly.
-	•	dArkOS4Clone – animations / effects are not available: its EmulationStation does not animate effects (stars, rain, bubbles…), so they stay frozen on screen. Set UI Settings → Theme Configuration → Effects → Off.
-	•	ROCKNIX: Use theme.xml.rocknix. Compatibility has been tested and confirmed by the community on Discord.
+•	Batocera / KNULLI / Pan4Elec: Use the default theme.xml. No changes required.
+
+•	dArkOS / dArkOS4Clone: The default configuration supports color schemes and UI scaling. theme.xml.darkos is available as a fallback if something doesn’t display correctly.
+	
+•	dArkOS4Clone – animations / effects are not available: its EmulationStation does not animate effects (stars, rain, bubbles…), so they stay frozen on screen. Set UI Settings → Theme Configuration → Effects → Off.
+	
+•	ROCKNIX: Use theme.xml.rocknix. Compatibility has been tested and confirmed by the community on Discord.
 
 🆕 What's new in v0.8.5
 
-	•	Better battery / Wi-Fi readability – a soft dark veil behind the top-left indicators on the Matrix green (noticeable) and Cyber ocean (very light) colorsets.
-	•	3 new systems with their own card, frame, info banner, texts in 7 languages, list banner and background: American Laser Games (alg), Wolfenstein (wolf) and PyMO (pymo).
-	•	Note for dArkOS4Clone: a system with no files under its exact ID only shows its name as text, so each system ID needs its own set of files.
+• Better battery / Wi-Fi readability – a soft dark veil behind the top-left indicators on the Matrix green (noticeable) and Cyber ocean (very light) colorsets.
+
+• 3 new systems with their own card, frame, info banner, texts in 7 languages, list banner and background: American Laser Games (alg), Wolfenstein (wolf) and PyMO (pymo).
+
+•	Note for dArkOS4Clone: a system with no files under its exact ID only shows its name as text, so each system ID needs its own set of files.
 
 ---
 
