@@ -4,10 +4,10 @@ PROJECT NOSTALGIA
 
 Inspired by the atmosphere of 90s Japanese arcades, Project Nostalgia brings the golden age of retro gaming to modern handheld devices through a distinctive visual identity.
 
-- 🏙️ Inspired by the atmosphere of 90s Japanese arcades
-- 💜 Dark Premium interface with neon aesthetics
-- 🕹️ Redesigned system carousel featuring custom illustrations
-- 📺 Optimized for 640×480 (4:3) handheld displays
+	•	🏙️ Inspired by the atmosphere of 90s Japanese arcades
+	•	💜 Dark Premium interface with neon aesthetics
+	•	🕹️ Redesigned system carousel featuring custom illustrations
+	•	📺 Optimized for 640×480 (4:3) handheld displays
 
 ---
 
@@ -29,7 +29,7 @@ Inspired by the atmosphere of 90s Japanese arcades, Project Nostalgia brings the
 
 ## 📦 Latest Release & Compatibility
 
-**Project Nostalgia v0.8.4**
+**Project Nostalgia v0.8.5**
 
 Get the latest version, including the multi-firmware package, from the GitHub releases page.
 
