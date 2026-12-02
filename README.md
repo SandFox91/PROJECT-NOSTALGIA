@@ -6,8 +6,8 @@ Inspired by the atmosphere of 90s Japanese arcades, Project Nostalgia brings the
 
 	•🏙️ Inspired by the atmosphere of 90s Japanese arcades
 	•💜 Dark Premium interface with neon aesthetics
-	•	🕹️ Redesigned system carousel featuring custom illustrations
-	•	📺 Optimized for 640×480 (4:3) handheld displays
+	•🕹️ Redesigned system carousel featuring custom illustrations
+	•📺 Optimized for 640×480 (4:3) handheld displays
 
 ---
 
