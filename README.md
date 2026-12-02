@@ -29,7 +29,7 @@ Inspired by the atmosphere of 90s Japanese arcades, Project Nostalgia brings the
 
 ## 📦 Latest Release & Compatibility
 
-**Project Nostalgia v0.7.7**
+**Project Nostalgia v0.8.4**
 
 Get the latest version, including the multi-firmware package, from the GitHub releases page.
 
