@@ -5,8 +5,11 @@ PROJECT NOSTALGIA
 Inspired by the atmosphere of 90s Japanese arcades, Project Nostalgia brings the golden age of retro gaming to modern handheld devices through a distinctive visual identity.
 
 • 🏙️ Inspired by the atmosphere of 90s Japanese arcades
+
 • 💜 Dark Premium interface with neon aesthetics
+
 • 🕹️ Redesigned system carousel featuring custom illustrations
+
 • 📺 Optimized for 640×480 (4:3) handheld displays
 
 ---
