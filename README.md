@@ -42,19 +42,29 @@ Get the latest version, including the multi-firmware package, from the GitHub re
 The multi-firmware package includes dedicated configuration files for different EmulationStation-based firmware distributions.
 
 Firmware	Configuration file	Status
+
 Batocera	theme.xml	Tested
+
 KNULLI	theme.xml	Tested
+
 Pan4Elec	theme.xml	Tested
+
 dArkOS	theme.xml	Community tested
+
 dArkOS4Clone	theme.xml.darkos4clone (recommended) or theme.xml	Tested (static theme: no animations, Effects: Off)
+
 ROCKNIX	theme.xml.rocknix	Community tested
 
 Firmware-specific notes
 
 * Batocera / KNULLI / Pan4Elec: Use the default theme.xml. No changes required.
+
 * dArkOS / dArkOS4Clone: The default configuration supports color schemes and UI scaling. theme.xml.darkos is available as a fallback if something doesn’t display correctly.
+
 * dArkOS4Clone – animations / effects are not available: its EmulationStation does not support animated storyboards, so dArkOS4Clone users get the static (non-animated) version of the theme. Use theme.xml.darkos4clone, which has Effects: Off by default. With plain theme.xml, set UI Settings → Theme Configuration → Effects → Off yourself, otherwise the stars, rain, bubbles, etc. stay frozen on screen.
+
 * Screen format (all firmwares): the theme is not limited to 4:3. Choose UI Settings → Theme Configuration → Screen format: 4:3 (default, 640×480 / 1024×768), 3:2 (720×480), 16:10 (1280×800), 5:3 (800×480), 16:9 (1280×720 / 960×544 / 1920×1080) or 1:1 (720×720 / 480×480). Formats other than 4:3 were validated by simulation, not yet on a device.
+
 * ROCKNIX: Use theme.xml.rocknix. Compatibility has been tested and confirmed by the community on Discord.
 
 🆕 What’s new in v0.8.7
