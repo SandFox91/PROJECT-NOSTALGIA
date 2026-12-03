@@ -1,4 +1,4 @@
-
+![Project Nostalgia](https://raw.githubusercontent.com/SandFox91/PROJECT-NOSTALGIA/main/IMG_3568.png)
 
 
 
@@ -15,13 +15,19 @@ Inspired by the atmosphere of 90s Japanese arcades, Project Nostalgia brings the
 
 ⸻
 
-📸 Screenshots
+## 📸 Screenshots
 
-🎮 Dreamcast – System Carousel
+### 🎮 Dreamcast – System Carousel
 
-🎮 Game Boy Color – System Carousel
+![Dreamcast System Carousel](u_screenshot_009.png)
 
-🕹️ Dreamcast – Game List
+### 🎮 Game Boy Color – System Carousel
+
+![Game Boy Color System Carousel](u_screenshot_011.png)
+
+### 🕹️ Dreamcast – Game List
+
+![Dreamcast Game List](u_screenshot_005.png)
 
 ⸻
 
